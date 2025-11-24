@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="636.0" prefWidth="688.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cadastrosimples.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text=" Cadastro de aluno" />
+      <VBox prefHeight="0.0" prefWidth="648.0">
+         <children>
+            <Label text="Nome do Aluno:" />
+            <TextField fx:id="TXTNome" />
+         </children>
+      </VBox>
+      <VBox layoutX="30.0" layoutY="250.0" prefHeight="0.0" prefWidth="648.0">
+         <children>
+            <Label text="Idade do Aluno:" />
+            <TextField fx:id="TXTidade" />
+         </children>
+      </VBox>
+      <VBox layoutX="30.0" layoutY="281.0" prefHeight="0.0" prefWidth="648.0">
+         <children>
+            <Label text="Curso:" />
+            <ComboBox fx:id="comboCurso" prefHeight="25.0" prefWidth="673.0" />
+         </children>
+      </VBox>
+      <HBox alignment="TOP_CENTER" prefHeight="25.0" prefWidth="555.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#adicionarAluno" text="Adicionar" />
+            <Separator prefWidth="200.0" />
+            <Button mnemonicParsing="false" onAction="#excluirAluno" text="Excluir" />
+         </children>
+      </HBox>
+      <TableView fx:id="tabela" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+          <TableColumn fx:id="colNome" prefWidth="204.0" text="Nome" />
+          <TableColumn fx:id="colIdade" minWidth="0.0" prefWidth="233.0" text="Idade" />
+            <TableColumn fx:id="colCurso" prefWidth="210.0" text="curso" />
+        </columns>
+      </TableView>
+   </children>
+</VBox>

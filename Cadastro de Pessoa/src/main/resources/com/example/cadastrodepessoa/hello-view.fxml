@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="TOP_CENTER" prefHeight="286.0" prefWidth="401.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cadastrodepessoa.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <HBox alignment="TOP_CENTER" prefHeight="3.0" prefWidth="361.0">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="442.0">
+               <children>
+                  <Label text="Nome:" />
+                  <TextField fx:id="TXTNome" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox layoutX="30.0" layoutY="132.0" prefHeight="3.0" prefWidth="361.0">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="442.0">
+               <children>
+                  <Label text="Idade:" />
+                  <TextField fx:id="TXTIdade" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_CENTER" layoutX="30.0" layoutY="163.0" prefHeight="3.0" prefWidth="361.0">
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="442.0">
+               <children>
+                  <Label text="Sexo:" />
+                  <TextField fx:id="TXTSexo" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox layoutX="30.0" layoutY="194.0" prefHeight="3.0" prefWidth="361.0">
+         <children>
+            <VBox prefHeight="100.0" prefWidth="442.0">
+               <children>
+                  <Label text="Pratica esportes:" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <CheckBox mnemonicParsing="false" text="Sim" />
+            <Separator prefWidth="200.0" />
+            <CheckBox layoutX="10.0" layoutY="10.0" mnemonicParsing="false" text="não" />
+         </children>
+      </HBox>
+   </children>
+</VBox>

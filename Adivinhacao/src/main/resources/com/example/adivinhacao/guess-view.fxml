@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.adivinhacao.GuessController"
+      alignment="CENTER"
+      spacing="20"
+      prefWidth="300" prefHeight="250">
+
+    <Label text="Adivinhe o número de 1 a 10:" />
+
+    <TextField fx:id="inputNumero" promptText="Digite um número" />
+
+    <Button text="Verificar" onAction="#verificar"/>
+
+    <Button text="Tentar Novamente" onAction="#tentarNovamente"/>
+
+    <Label fx:id="resultado" text="" />
+
+</VBox>

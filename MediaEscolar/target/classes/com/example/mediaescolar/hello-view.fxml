@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="1000.0" prefWidth="1000.0" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.mediaescolar.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text="calculadora de média" />
+      <VBox prefHeight="41.0" prefWidth="421.0">
+         <children>
+            <Label text="Digite o nome do aluno:" />
+            <TextField fx:id="NomeAluno" />
+         </children>
+      </VBox>
+      <VBox layoutX="30.0" layoutY="67.0" prefHeight="19.0" prefWidth="421.0">
+         <children>
+            <Label text="Digite a primeira nota:" />
+            <TextField fx:id="Nota1" />
+         </children>
+      </VBox>
+      <VBox layoutX="30.0" layoutY="147.0" prefHeight="19.0" prefWidth="421.0">
+         <children>
+            <Label text="Digite a segunda nota:" />
+            <TextField fx:id="Nota2" />
+         </children>
+      </VBox>
+      <VBox layoutX="30.0" layoutY="153.0" prefHeight="20.0" prefWidth="421.0">
+         <children>
+            <Label text="Digite a terceira nota :" />
+            <TextField fx:id="Nota3" />
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" prefHeight="119.0" prefWidth="421.0">
+         <children>
+            <Label fx:id="LBLresultado" text="0">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+         </children>
+      </HBox>
+      <Button fx:id="Conversor" mnemonicParsing="false" onAction="#calcularMedia" text="calculcar média" />
+   </children>
+</VBox>

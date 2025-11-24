@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="TOP_CENTER"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.montagemdelanche.LancheController"
+      prefWidth="500" prefHeight="500">
+
+    <padding>
+        <Insets top="20" bottom="20" left="20" right="20"/>
+    </padding>
+
+    <Label text="Montagem de Lanche" style="-fx-font-size: 22px; -fx-font-weight: bold"/>
+
+
+    <HBox spacing="10">
+        <Label text="Nome do cliente:"/>
+        <TextField fx:id="txtNome" prefWidth="300"/>
+    </HBox>
+
+
+    <HBox spacing="10">
+        <Label text="Tipo de pão:"/>
+        <ComboBox fx:id="comboPao" prefWidth="200"/>
+    </HBox>
+
+
+    <VBox spacing="5">
+        <Label text="Tipo de carne:"/>
+
+
+        <fx:define>
+            <ToggleGroup fx:id="grupoCarne"/>
+        </fx:define>
+
+
+        <RadioButton text="Bovina" fx:id="rbBovina" toggleGroup="$grupoCarne"/>
+        <RadioButton text="Frango" fx:id="rbFrango" toggleGroup="$grupoCarne"/>
+        <RadioButton text="Soja" fx:id="rbSoja" toggleGroup="$grupoCarne"/>
+    </VBox>
+
+
+    <VBox spacing="5">
+        <Label text="Adicionais:"/>
+        <CheckBox text="Queijo" fx:id="ckQueijo"/>
+        <CheckBox text="Bacon" fx:id="ckBacon"/>
+        <CheckBox text="Salada" fx:id="ckSalada"/>
+        <CheckBox text="Molho" fx:id="ckMolho"/>
+    </VBox>
+
+    <Button text="Gerar Pedido" onAction="#gerarPedido"/>
+
+    <Label fx:id="lblResultado" style="-fx-font-size: 16px; -fx-text-fill: green"/>
+
+</VBox>
